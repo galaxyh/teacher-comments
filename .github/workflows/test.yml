@@ -115,7 +115,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: pnpm/action-setup@v3
         with: { version: 9 }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with: { node-version: '20', cache: 'pnpm', cache-dependency-path: frontend/pnpm-lock.yaml }
       - run: pnpm install --frozen-lockfile
         working-directory: ./frontend
@@ -133,7 +133,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: pnpm/action-setup@v3
         with: { version: 9 }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with: { node-version: '20', cache: 'pnpm', cache-dependency-path: frontend/pnpm-lock.yaml }
       - run: pnpm install --frozen-lockfile
         working-directory: ./frontend
@@ -188,7 +188,7 @@ jobs:
       - uses: astral-sh/setup-uv@v3
       - uses: pnpm/action-setup@v3
         with: { version: 9 }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with: { node-version: '20', cache: 'pnpm', cache-dependency-path: frontend/pnpm-lock.yaml }
       - run: uv sync --frozen
         working-directory: ./backend
